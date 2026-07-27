@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+dist/
+*.egg-info/
+
+# Local evaluation artifacts are intentionally not part of the repository.
+examples/synthetic_cases.jsonl
+examples/text_cases/
+reports/
+scripts/generate_text_cases.py
+scripts/score_text_cases.py
